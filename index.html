@@ -1942,6 +1942,59 @@
             <p class="section-sub reveal">From a voice-controlled desktop assistant to a multi-source RAG workspace and
                 an oceanographic data explorer.</p>
 
+            <!-- Rose -->
+            <div class="project-card reveal">
+                <div class="proj-head">
+                    <div>
+                        <span class="proj-tag">Voice AI · Screen Agent · Windows</span>
+                        <div class="proj-title">Rose</div>
+                    </div>
+                    <div class="proj-links">
+                        <a href="https://achalnawal2745.github.io/rose-site/" target="_blank" rel="noopener">Live Site ↗</a>
+                        <a href="https://github.com/Achalnawal2745/rose" target="_blank" rel="noopener">GitHub ↗</a>
+                        <a href="https://github.com/Achalnawal2745/rose/releases/latest/download/Rose-Windows-Setup.exe"
+                            target="_blank" rel="noopener">Download ↗</a>
+                    </div>
+                </div>
+                <p class="proj-desc">A free, open-source, hands-free voice and screen assistant for Windows. Speak or
+                    type in Hindi, English or Hinglish and Rose looks at your screen, moves its own pointer and gets the
+                    job done: "Bolo. Rose kar dega."</p>
+                <div class="proj-stack">
+                    <span class="chip">Electron</span><span class="chip">Node.js</span><span
+                        class="chip">Rust</span><span class="chip">Windows UIAutomation</span><span
+                        class="chip">Gemini</span><span class="chip">OpenAI</span><span
+                        class="chip">Ollama</span>
+                </div>
+                <ul class="proj-highlights">
+                    <li>Built a hybrid command layer: simple actions like scrolling, tiling windows and clicking run
+                        locally with zero AI calls, while open-ended requests go to the user's chosen AI along with a
+                        screenshot of the screen.</li>
+                    <li>Designed a "click by number" flow: Rose labels every control on screen, then acts on commands
+                        like "show numbers" followed by "click 7".</li>
+                    <li>Supports speech and replies in 186 languages, with Hindi, English and Hinglish working out of
+                        the box.</li>
+                    <li>Built for safe control: Esc stops everything at any time, users choose how often Rose checks
+                        before acting, and API keys stay encrypted on the user's PC.</li>
+                </ul>
+                <button class="proj-toggle" data-toggle="rose">+ more technical detail</button>
+                <div class="proj-detail" id="rose">
+                    <div class="proj-detail-inner">
+                        <p><b style="color:var(--text)">Electron + Rust architecture:</b> the Electron app handles
+                            windows, speech grammar, AI providers and the on-screen overlay, while a long-running Rust
+                            helper (<code>rose-win</code>) does the native Windows work over stdin/stdout: UI
+                            Automation that reads the front window's controls (skipping hidden and password fields),
+                            GPU screen capture that skips unchanged frames, and an input guard that releases held keys
+                            when you press Stop.</p>
+                        <p><b style="color:var(--text)">Bring your own AI:</b> works with Gemini, OpenAI or another
+                            provider, or runs fully on a local model through Ollama.</p>
+                        <p><b style="color:var(--text)">Distribution:</b> MIT licensed for Windows 10 and 11, shipped as
+                            an installer and a portable build, with a project site that includes an in-page demo of the
+                            commands. Try it: "open YouTube, GitHub and Maps side by side", then "split my screen in
+                            quarters".</p>
+                    </div>
+                </div>
+            </div>
+
             <!-- TITAN -->
             <div class="project-card reveal">
                 <div class="proj-head">
@@ -2188,6 +2241,12 @@
                             class="ci-fallback" style="color:#4C8DFF" viewBox="0 0 24 24" fill="currentColor">
                             <circle cx="12" cy="12" r="10" />
                         </svg></span>TypeScript</span>
+                <span class="chip-compact" data-cat="languages" data-skill="Rust" data-tip="Languages · Systems"><span
+                        class="ci"><img src="https://cdn.simpleicons.org/rust/DEA584" alt="" loading="lazy"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg
+                            class="ci-fallback" style="color:#4C8DFF" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>Rust</span>
                 <span class="chip-compact" data-cat="languages" data-skill="HTML" data-tip="Languages · Web"><span
                         class="ci"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" loading="lazy"
                             onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg
@@ -2307,6 +2366,20 @@
                             <circle cx="12" cy="12" r="10" />
                         </svg></span>Windows UIAutomation</span>
 
+                <span class="chip-compact" data-cat="tools" data-skill="Node.js"
+                    data-tip="Runtime · Production"><span class="ci"><img
+                            src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="" loading="lazy"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg
+                            class="ci-fallback" style="color:#4C8DFF" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>Node.js</span>
+                <span class="chip-compact" data-cat="tools" data-skill="Electron"
+                    data-tip="Desktop · Production"><span class="ci"><img
+                            src="https://cdn.simpleicons.org/electron/47848F" alt="" loading="lazy"
+                            onerror="this.style.display='none';this.nextElementSibling.style.display='block';"><svg
+                            class="ci-fallback" style="color:#4C8DFF" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>Electron</span>
                 <span class="chip-compact" data-cat="tools" data-skill="FastAPI"
                     data-tip="Frameworks · Production"><span class="ci"><img
                             src="https://cdn.simpleicons.org/fastapi/009688" alt="" loading="lazy"
@@ -2445,7 +2518,7 @@
         const bootMessages = [
             "> initializing profile...",
             "> loading achal_nawal.dev",
-            "> mounting projects/ [titan2.0, chatfusion, patchforge, floatchat, drawpad]",
+            "> mounting projects/ [rose, titan2.0, chatfusion, patchforge, floatchat, drawpad]",
             "> status: <span class='ok'>ONLINE</span>"
         ];
         const bootEl = document.getElementById('bootLines');
@@ -2518,18 +2591,19 @@
                 "Specializes in building low-latency, scalable systems integrating LLMs, WebSockets, and multithreaded backends."
             ],
             skills: () => [
-                "<span class='t-accent'>Languages:</span> Python, C++, C, JavaScript, HTML/CSS, SQL",
+                "<span class='t-accent'>Languages:</span> Python, C++, C, JavaScript, Rust, HTML/CSS, SQL",
                 "<span class='t-accent'>GenAI & AI/ML:</span> LLM Apps, RAG Pipelines, Prompt Automation, PyTorch, Scikit-learn, OpenCV, MediaPipe, YOLOv8",
                 "<span class='t-accent'>Cloud & Platforms:</span> Azure OpenAI, Azure Doc Intel, Azure Service Bus, Gemini API",
                 "<span class='t-accent'>Data & Analytics:</span> PostgreSQL, MySQL, ChromaDB, ETL Pipelines, Streamlit",
                 "<span class='t-accent'>Systems & Networking:</span> WebSockets, REST APIs, Windows UIAutomation",
-                "<span class='t-accent'>Frameworks & Tools:</span> FastAPI, Flask, PyQt6, Docling, NetworkX, RapidFuzz, Git, Docker, Postman"
+                "<span class='t-accent'>Frameworks & Tools:</span> FastAPI, Flask, Node.js, Electron, PyQt6, Docling, NetworkX, RapidFuzz, Git, Docker, Postman"
             ],
             projects: () => [
-                "1. <span class='t-success'>TITAN 2.0</span>: Real-time Multimodal Desktop AI (Gemini Live, WebSockets, PyQt6)",
-                "2. <span class='t-success'>ChatFusion</span>: Multi-source RAG workspace (Whisper, ChromaDB, Sentence Transformers)",
-                "3. <span class='t-success'>PatchForge AI</span>: 4-agent autonomous DevSecOps pipeline",
-                "4. <span class='t-success'>FloatChat</span>: ARGO ocean sensor NetCDF pipeline & conversational analytics"
+                "1. <span class='t-success'>Rose</span>: Hindi/English/Hinglish voice & screen AI copilot for Windows (open source)",
+                "2. <span class='t-success'>TITAN 2.0</span>: Real-time Multimodal Desktop AI (Gemini Live, WebSockets, PyQt6)",
+                "3. <span class='t-success'>ChatFusion</span>: Multi-source RAG workspace (Whisper, ChromaDB, Sentence Transformers)",
+                "4. <span class='t-success'>PatchForge AI</span>: 4-agent autonomous DevSecOps pipeline",
+                "5. <span class='t-success'>FloatChat</span>: ARGO ocean sensor NetCDF pipeline & conversational analytics"
             ],
             resume: () => {
                 window.open('Achal_Nawal_Resume.pdf', '_blank');

@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Achal Nawal — SDE &amp; GenAI Systems Engineer</title>
+    <title>Achal Nawal — SDE, GenAI &amp; Cybersecurity Engineer</title>
     <meta name="description"
-        content="Portfolio of Achal Nawal — Computer Engineering @ Thapar Institute. SDE, GenAI Systems, Real-Time AI, RAG Pipelines & Enterprise Automation.">
+        content="Portfolio of Achal Nawal — Computer Engineering @ Thapar Institute. Cybersecurity, SOC Threat Detection, SDE, GenAI Systems, Real-Time AI, RAG Pipelines & Enterprise Automation.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -1217,6 +1217,42 @@
             opacity: 0.35;
         }
 
+        /* ---------- RESUME CARDS ---------- */
+        .resume-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        .resume-card {
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            background: var(--panel-2);
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .resume-card:hover {
+            border-color: rgba(76, 141, 255, 0.4);
+            box-shadow: 0 20px 40px -20px rgba(76, 141, 255, 0.25);
+            transform: translateY(-3px);
+        }
+
+        .resume-card .proj-stack {
+            margin-bottom: 0;
+        }
+
+        .resume-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: auto;
+            padding-top: 6px;
+        }
+
         .proj-head {
             display: flex;
             justify-content: space-between;
@@ -1670,7 +1706,7 @@
                 <li><a href="#projects" data-nav>Projects</a></li>
                 <li><a href="#skills" data-nav>Skills</a></li>
                 <li><a href="#contact" data-nav>Contact</a></li>
-                <li><a href="Achal_Nawal_Resume.pdf" target="_blank" rel="noopener" class="nav-resume-btn">Resume ↗</a>
+                <li><a href="#resume" class="nav-resume-btn">Resumes ↓</a>
                 </li>
             </ul>
         </div>
@@ -1694,7 +1730,8 @@
                 <p class="hero-desc reveal">
                     I build high-throughput <b>software systems</b> and production <b>GenAI architectures</b> — bridging
                     low-latency backend engineering (FastAPI, WebSockets, Concurrency) with multimodal LLMs, agentic
-                    workflows, and document intelligence.
+                    workflows, and document intelligence. I also build <b>cybersecurity</b> tools — SOC threat
+                    detection, honeypots, and vulnerability analysis (MITRE ATT&amp;CK).
                 </p>
 
                 <div class="hero-ctas reveal">
@@ -1706,7 +1743,7 @@
                         </svg>
                         <span>View Projects</span>
                     </a>
-                    <a href="Achal_Nawal_Resume.pdf" target="_blank" rel="noopener" class="btn btn-icon-pill">
+                    <a href="#resume" class="btn btn-icon-pill">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                             stroke-width="2">
                             <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
@@ -1714,7 +1751,7 @@
                             <line x1="16" y1="13" x2="8" y2="13" />
                             <line x1="16" y1="17" x2="8" y2="17" />
                         </svg>
-                        <span>Resume PDF ↗</span>
+                        <span>Resumes ↓</span>
                     </a>
                     <a href="https://github.com/Achalnawal2745" target="_blank" rel="noopener"
                         class="btn btn-icon-pill">
@@ -1753,7 +1790,7 @@
                     <div class="avatar-fallback">AN</div>
                 </div>
                 <div class="avatar-status-badge">
-                    <span class="dot"></span> Open for SDE / AI Roles
+                    <span class="dot"></span> Open for SDE / AI / Security Roles
                 </div>
                 <div class="avatar-caption">Achal Nawal</div>
                 <div class="avatar-sub">Computer Engineering @ TIET</div>
@@ -1811,6 +1848,8 @@
                     PyTorch, Azure OpenAI, PostgreSQL</div>
                 <div class="terminal-line"><span class="t-success">[OK]</span> Real-time Multimodal Assistant (TITAN
                     2.0) mounted.</div>
+                <div class="terminal-line"><span class="t-success">[OK]</span> Security Modules: AegisLog AI,
+                    SentinelWatch, PatchForge AI loaded.</div>
                 <div class="terminal-line"><span class="t-info">[INFO]</span> Type <span class="t-accent">'help'</span>
                     or click the buttons above to interact with this console.</div>
             </div>
@@ -1828,8 +1867,8 @@
         <div class="wrap">
             <div class="eyebrow reveal">01 / About</div>
             <h2 class="section-title reveal">Background &amp; Focus</h2>
-            <p class="section-sub reveal">Computer Engineering student building AI applications, RAG pipelines, and
-                high-performance backend systems.</p>
+            <p class="section-sub reveal">Computer Engineering student building AI applications, RAG pipelines,
+                high-performance backend systems, and AI-enabled cybersecurity tools.</p>
 
             <div class="about-grid reveal">
                 <div class="about-text">
@@ -1841,7 +1880,7 @@
                         </div>
                         <div>
                             <div class="profile-name">Achal Nawal</div>
-                            <div class="profile-role">Computer Engineering · SDE &amp; GenAI Systems Engineer</div>
+                            <div class="profile-role">Computer Engineering · SDE, GenAI &amp; Cybersecurity</div>
                         </div>
                     </div>
                     <p>I'm a Computer Engineering student at <b>Thapar Institute of Engineering &amp; Technology</b> who
@@ -1854,9 +1893,18 @@
                         at scale. Through research collaboration at <b>Thapar Institute</b> with the <b>University of
                             Queensland</b>, I worked on adversarial training for a multimodal deepfake detector —
                         research accepted at <b>CVPR 2026</b>.</p>
-                    <p>Outside of internships, I design and build full systems on my own: a real-time voice-controlled
-                        desktop AI assistant, a multi-source RAG workspace, an autonomous DevSecOps pipeline, and a
-                        natural-language interface over oceanographic sensor data.</p>
+                    <p>Alongside AI and software engineering, I work in <b>cybersecurity</b>: security automation and
+                        AI-enabled threat detection.
+                        I've built SOC investigation pipelines, <b>MITRE ATT&amp;CK</b>-mapped detection systems,
+                        vulnerability-analysis tools, honeypots, and adversarially robust ML systems, with a habit of
+                        threat-modeling the AI itself, such as hardening LLM pipelines against prompt injection.
+                        Relevant coursework: Computer &amp; Network Security, Computer Networks, Operating Systems,
+                        Database Management Systems, and Data Structures &amp; Algorithms.</p>
+                    <p>Outside of internships, I design and build full systems on my own: an AI-assisted SOC threat
+                        detection and incident-investigation platform, a deception-based security honeypot, an
+                        autonomous DevSecOps pipeline, a real-time voice-controlled desktop AI assistant, a
+                        multi-source RAG workspace, a voice and screen copilot for Windows, and a natural-language
+                        interface over oceanographic sensor data.</p>
                 </div>
                 <div class="facts">
                     <div class="fact"><span class="fact-k">Education</span><span class="fact-v">B.E. Computer
@@ -1865,8 +1913,10 @@
                             India</span></div>
                     <div class="fact"><span class="fact-k">Core Stack</span><span class="fact-v">Python · FastAPI ·
                             Azure OpenAI</span></div>
-                    <div class="fact"><span class="fact-k">Focus</span><span class="fact-v">SDE · GenAI Systems ·
-                            RAG</span></div>
+                    <div class="fact"><span class="fact-k">Focus</span><span class="fact-v">SDE · AI / GenAI Systems ·
+                            Cybersecurity</span></div>
+                    <div class="fact"><span class="fact-k">Security</span><span class="fact-v">Threat Detection ·
+                            SOC Automation · AppSec · Honeypots</span></div>
                     <div class="fact"><span class="fact-k">Email</span><span class="fact-v copyable"
                             data-copy="achalnawal2005@gmail.com">achalnawal2005@gmail.com</span></div>
                     <div class="fact"><span class="fact-k">Phone</span><span class="fact-v copyable"
@@ -1924,6 +1974,8 @@
                     <ul>
                         <li>Implemented adversarial training for the HAMMER multimodal deepfake detection model, using a
                             CNN-based generator to craft image perturbations.</li>
+                        <li>Directly applied attack/defense methodology relevant to AI-system security by crafting
+                            adversarial image perturbations against the detector.</li>
                         <li>Improved model robustness by training on mixed clean and adversarial samples, evaluating
                             with AUC, EER, and IoU metrics.</li>
                         <li>Co-authored "Adv-HAMMER: Adversarially Robust Multimodal Fake Detection with
@@ -2136,7 +2188,7 @@
                 <div class="proj-stack">
                     <span class="chip">React</span><span class="chip">TypeScript</span><span
                         class="chip">Vite</span><span class="chip">Python</span><span class="chip">Gemini 2.5
-                        Flash</span>
+                        Flash</span><span class="chip">OWASP/CWE</span>
                 </div>
                 <ul class="proj-highlights">
                     <li>Chained four sequential agents — Developer, CyberSec Auditor, Auto-Patcher, and Git Automator —
@@ -2163,6 +2215,68 @@
                             lines were removed and added between the vulnerable and patched versions of the code.</p>
                     </div>
                 </div>
+            </div>
+
+            <!-- AegisLog AI -->
+            <div class="project-card reveal">
+                <div class="proj-head">
+                    <div>
+                        <span class="proj-tag">Cybersecurity · SOC · Threat Detection</span>
+                        <div class="proj-title">AegisLog AI</div>
+                    </div>
+                    <div class="proj-links">
+                        <a href="https://github.com/Achalnawal2745/aegislog-ai" target="_blank" rel="noopener">GitHub
+                            ↗</a>
+                    </div>
+                </div>
+                <p class="proj-desc">An AI-assisted SOC threat detection and incident investigation platform that
+                    ingests audit logs, detects anomalous behavior, and turns raw events into evidence-backed
+                    investigation reports.</p>
+                <div class="proj-stack">
+                    <span class="chip">Python</span><span class="chip">Isolation Forest</span><span
+                        class="chip">NetworkX</span><span class="chip">MITRE ATT&amp;CK</span><span
+                        class="chip">RAG</span><span class="chip">TF-IDF</span>
+                </div>
+                <ul class="proj-highlights">
+                    <li>Built an end-to-end SOC investigation pipeline that ingests audit logs, detects anomalous
+                        behavior, correlates security events, maps incidents to MITRE ATT&amp;CK techniques, assigns
+                        risk scores, and generates evidence-backed investigation reports.</li>
+                    <li>Combined unsupervised anomaly detection (Isolation Forest over 29 causal, per-user behavioral
+                        features) with a temporal entity-graph correlation engine matching 6 attack motifs: brute-force
+                        takeover, impossible travel, lateral movement, staged exfiltration, and more.</li>
+                    <li>Designed a retrieval-augmented investigation module with a citation-verification gate that
+                        discards any unverified claim, and hardened it against prompt injection by sanitizing hostile
+                        log content before any LLM exposure.</li>
+                </ul>
+            </div>
+
+            <!-- SentinelWatch -->
+            <div class="project-card reveal">
+                <div class="proj-head">
+                    <div>
+                        <span class="proj-tag">Cybersecurity · Deception · Honeypot</span>
+                        <div class="proj-title">SentinelWatch</div>
+                    </div>
+                    <div class="proj-links">
+                        <a href="https://github.com/Achalnawal2745/honeypot-site" target="_blank" rel="noopener">GitHub
+                            ↗</a>
+                    </div>
+                </div>
+                <p class="proj-desc">A deception-based security honeypot that lures attackers into decoy resources,
+                    detects reconnaissance and intrusion attempts, and visualizes them on a live monitoring
+                    dashboard.</p>
+                <div class="proj-stack">
+                    <span class="chip">Python</span><span class="chip">Flask</span><span class="chip">HTML</span><span
+                        class="chip">CSS</span><span class="chip">Honeypot</span><span
+                        class="chip">Threat Detection</span><span class="chip">Security Logging</span>
+                </div>
+                <ul class="proj-highlights">
+                    <li>Built a multi-layered honeypot with a fake corporate login portal, decoy admin APIs, and
+                        restricted file routes, plus automated probe detection for reconnaissance patterns such as
+                        admin-path scans and <code>.env</code> access, scored LOW / MEDIUM / HIGH / CRITICAL.</li>
+                    <li>Developed a real-time monitoring dashboard visualizing intrusion attempts and source IPs, with
+                        high-fidelity security logging and forensic tracking of every decoy-resource interaction.</li>
+                </ul>
             </div>
 
             <!-- Hand Gesture Drawing Pad -->
@@ -2213,6 +2327,7 @@
                 <button class="skill-filter-btn" data-filter="data">Data &amp; Analytics</button>
                 <button class="skill-filter-btn" data-filter="systems">Networking &amp; Systems</button>
                 <button class="skill-filter-btn" data-filter="tools">Frameworks &amp; Tools</button>
+                <button class="skill-filter-btn" data-filter="security">Cybersecurity</button>
             </div>
 
             <div class="skill-cloud reveal" id="skillsContainer">
@@ -2349,6 +2464,32 @@
                             <circle cx="12" cy="12" r="10" />
                         </svg></span>Streamlit</span>
 
+                <span class="chip-compact" data-cat="security" data-skill="MITRE ATT&amp;CK"
+                    data-tip="Security · Threat Mapping"><span class="ci"><svg style="color:#FF6B81"
+                            viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>MITRE ATT&amp;CK</span>
+                <span class="chip-compact" data-cat="security" data-skill="OWASP"
+                    data-tip="Security · AppSec"><span class="ci"><svg style="color:#FF6B81" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>OWASP Top 10 / CWE</span>
+                <span class="chip-compact" data-cat="security" data-skill="Threat Detection"
+                    data-tip="Security · SOC"><span class="ci"><svg style="color:#FF6B81" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>Threat Detection</span>
+                <span class="chip-compact" data-cat="security" data-skill="Isolation Forest"
+                    data-tip="Security · Anomaly Detection"><span class="ci"><svg style="color:#FF6B81"
+                            viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>Anomaly Detection</span>
+                <span class="chip-compact" data-cat="security" data-skill="Honeypot"
+                    data-tip="Security · Deception"><span class="ci"><svg style="color:#FF6B81" viewBox="0 0 24 24"
+                            fill="currentColor">
+                            <circle cx="12" cy="12" r="10" />
+                        </svg></span>Honeypots &amp; Deception</span>
+
                 <span class="chip-compact" data-cat="systems" data-skill="WebSockets"
                     data-tip="Systems · Production"><span class="ci"><svg style="color:#4CE0D2" viewBox="0 0 24 24"
                             fill="currentColor">
@@ -2468,6 +2609,54 @@
         </div>
     </section>
 
+    <!-- RESUME -->
+    <section id="resume" class="section-pad">
+        <div class="wrap">
+            <div class="eyebrow reveal">06 / Resume</div>
+            <h2 class="section-title reveal">Pick the resume that fits the role</h2>
+            <p class="section-sub reveal">Same background, two versions: one for software and AI roles, one for
+                cybersecurity roles.</p>
+
+            <div class="resume-grid">
+                <div class="resume-card reveal">
+                    <div>
+                        <span class="proj-tag">SDE · AI / GenAI Roles</span>
+                        <div class="proj-title">General Resume</div>
+                    </div>
+                    <p class="proj-desc" style="margin-bottom:0;">Software engineering and GenAI systems: RAG
+                        pipelines, agentic workflows, document intelligence, real-time AI, and backend engineering.</p>
+                    <div class="proj-stack">
+                        <span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Azure
+                            OpenAI</span><span class="chip">RAG</span><span class="chip">WebSockets</span>
+                    </div>
+                    <div class="resume-actions proj-links">
+                        <a href="Achal_Nawal_Resume.pdf" target="_blank" rel="noopener">View ↗</a>
+                        <a href="Achal_Nawal_Resume.pdf" download>Download PDF ↓</a>
+                    </div>
+                </div>
+
+                <div class="resume-card reveal">
+                    <div>
+                        <span class="proj-tag">Cybersecurity · SOC · AppSec Roles</span>
+                        <div class="proj-title">Cybersecurity Resume</div>
+                    </div>
+                    <p class="proj-desc" style="margin-bottom:0;">Security automation and AI-enabled threat detection:
+                        SOC investigation pipelines, MITRE ATT&amp;CK-mapped detection, vulnerability analysis,
+                        honeypots, and adversarially robust ML.</p>
+                    <div class="proj-stack">
+                        <span class="chip">MITRE ATT&amp;CK</span><span class="chip">Threat Detection</span><span
+                            class="chip">OWASP/CWE</span><span class="chip">Honeypots</span><span
+                            class="chip">Adversarial ML</span>
+                    </div>
+                    <div class="resume-actions proj-links">
+                        <a href="Achal_Nawal_Resume_Cybersec.pdf" target="_blank" rel="noopener">View ↗</a>
+                        <a href="Achal_Nawal_Resume_Cybersec.pdf" download>Download PDF ↓</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact" class="contact-section wrap">
         <div class="contact-box reveal">
@@ -2518,7 +2707,7 @@
         const bootMessages = [
             "> initializing profile...",
             "> loading achal_nawal.dev",
-            "> mounting projects/ [rose, titan2.0, chatfusion, patchforge, floatchat, drawpad]",
+            "> mounting projects/ [rose, titan2.0, chatfusion, patchforge, aegislog, sentinelwatch, floatchat, drawpad]",
             "> status: <span class='ok'>ONLINE</span>"
         ];
         const bootEl = document.getElementById('bootLines');
@@ -2538,6 +2727,8 @@
             "Software Development Engineer (SDE)",
             "GenAI Systems Architect",
             "Real-Time Multimodal AI Engineer",
+            "Cybersecurity & Threat Detection Builder",
+            "AI-Powered SOC Automation Developer",
             "RAG & Agentic Automation Developer"
         ];
         let rIndex = 0;
@@ -2581,21 +2772,23 @@
                 "  • <span class='t-success'>whoami</span>    - About Achal & current focus",
                 "  • <span class='t-success'>skills</span>    - List core tech stack & frameworks",
                 "  • <span class='t-success'>projects</span>  - Breakdown of key shipped projects",
-                "  • <span class='t-success'>resume</span>    - Opens Achal's official resume",
+                "  • <span class='t-success'>resume</span>    - Shows both resumes (SDE/AI and Cybersecurity)",
                 "  • <span class='t-success'>contact</span>   - Contact channels & social links",
                 "  • <span class='t-success'>clear</span>     - Clears the terminal screen"
             ],
             whoami: () => [
                 "<span class='t-accent'>Achal Nawal</span> — Computer Engineering @ Thapar Institute (CGPA 8.6/10).",
                 "Interned at AmberFlux EdgeAI (Enterprise Document AI) & Univ of Queensland (Adversarial ML, CVPR '26).",
-                "Specializes in building low-latency, scalable systems integrating LLMs, WebSockets, and multithreaded backends."
+                "Specializes in building low-latency, scalable systems integrating LLMs, WebSockets, and multithreaded backends.",
+                "<span class='t-accent'>Security focus:</span> SOC threat detection (AegisLog AI), honeypots & deception (SentinelWatch), AppSec automation (PatchForge AI), adversarial ML research."
             ],
             skills: () => [
                 "<span class='t-accent'>Languages:</span> Python, C++, C, JavaScript, Rust, HTML/CSS, SQL",
                 "<span class='t-accent'>GenAI & AI/ML:</span> LLM Apps, RAG Pipelines, Prompt Automation, PyTorch, Scikit-learn, OpenCV, MediaPipe, YOLOv8",
                 "<span class='t-accent'>Cloud & Platforms:</span> Azure OpenAI, Azure Doc Intel, Azure Service Bus, Gemini API",
                 "<span class='t-accent'>Data & Analytics:</span> PostgreSQL, MySQL, ChromaDB, ETL Pipelines, Streamlit",
-                "<span class='t-accent'>Systems & Networking:</span> WebSockets, REST APIs, Windows UIAutomation",
+                "<span class='t-accent'>Cybersecurity:</span> Threat Detection & SOC Automation, MITRE ATT&CK, Honeypots & Deception, OWASP Top 10/CWE, Anomaly Detection (Isolation Forest), Prompt-Injection Guardrails",
+                "<span class='t-accent'>Systems & Networking:</span> WebSockets, REST APIs, Windows UIAutomation, TCP/IP, DNS, HTTP/HTTPS, TLS, Firewalls",
                 "<span class='t-accent'>Frameworks & Tools:</span> FastAPI, Flask, Node.js, Electron, PyQt6, Docling, NetworkX, RapidFuzz, Git, Docker, Postman"
             ],
             projects: () => [
@@ -2603,11 +2796,17 @@
                 "2. <span class='t-success'>TITAN 2.0</span>: Real-time Multimodal Desktop AI (Gemini Live, WebSockets, PyQt6)",
                 "3. <span class='t-success'>ChatFusion</span>: Multi-source RAG workspace (Whisper, ChromaDB, Sentence Transformers)",
                 "4. <span class='t-success'>PatchForge AI</span>: 4-agent autonomous DevSecOps pipeline",
-                "5. <span class='t-success'>FloatChat</span>: ARGO ocean sensor NetCDF pipeline & conversational analytics"
+                "5. <span class='t-success'>FloatChat</span>: ARGO ocean sensor NetCDF pipeline & conversational analytics",
+                "6. <span class='t-success'>AegisLog AI</span>: AI-assisted SOC threat detection & incident investigation (MITRE ATT&CK)",
+                "7. <span class='t-success'>SentinelWatch</span>: Deception-based security honeypot with live monitoring dashboard"
             ],
             resume: () => {
-                window.open('Achal_Nawal_Resume.pdf', '_blank');
-                return ["<span class='t-success'>[ACTION]</span> Opening Achal_Nawal_Resume.pdf in a new tab..."];
+                document.getElementById('resume').scrollIntoView({ behavior: 'smooth' });
+                return [
+                    "<span class='t-success'>[ACTION]</span> Scrolling to the Resume section...",
+                    "📄 SDE / AI: <a class='t-info' href='Achal_Nawal_Resume.pdf' target='_blank' rel='noopener'>Achal_Nawal_Resume.pdf</a>",
+                    "🛡️ Cybersecurity: <a class='t-info' href='Achal_Nawal_Resume_Cybersec.pdf' target='_blank' rel='noopener'>Achal_Nawal_Resume_Cybersec.pdf</a>"
+                ];
             },
             contact: () => [
                 "📧 Email: <span class='t-success'>achalnawal2005@gmail.com</span>",

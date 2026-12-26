@@ -1664,6 +1664,55 @@
             max-width: 100%;
         }
 
+        /* grid children may shrink below their content width */
+        .hero-layout>* {
+            min-width: 0;
+        }
+
+        html,
+        body {
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        @media (max-width: 900px) {
+            .hero-layout {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .boot-lines div {
+                white-space: pre-wrap;
+                word-break: break-word;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero {
+                padding-top: 100px;
+                padding-bottom: 60px;
+            }
+
+            .hero-desc {
+                font-size: 15px;
+            }
+
+            .hero-ctas .btn {
+                white-space: normal;
+            }
+
+            .resume-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            .resume-card {
+                padding: 20px;
+            }
+
+            .project-card {
+                overflow-wrap: anywhere;
+            }
+        }
+
         @media (max-width: 480px) {
             .hero-name {
                 font-size: clamp(32px, 11vw, 44px);
@@ -2660,9 +2709,9 @@
     <!-- CONTACT -->
     <section id="contact" class="contact-section wrap">
         <div class="contact-box reveal">
-            <div class="eyebrow" style="justify-content:center;">06 / Contact</div>
+            <div class="eyebrow" style="justify-content:center;">07 / Contact</div>
             <h2>Let's build something.</h2>
-            <p>Actively looking for SDE, GenAI Systems, and Software Engineering roles. Reach out.</p>
+            <p>Actively looking for SDE, AI / GenAI Systems, and Cybersecurity roles. Reach out.</p>
             <div class="contact-links">
                 <a href="mailto:achalnawal2005@gmail.com" class="btn btn-primary copyable"
                     data-copy="achalnawal2005@gmail.com">
